@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>madinati Meknes</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    html{
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: 'Cairo', sans-serif;
+        background-color: #f5f5f5;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    a {text-decoration:none; color:inherit;}
+
+    /* Header متحرك */
+    header {
+        background: linear-gradient(-45deg, #006644, #009966, #33cc99, #006644);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        color: #fff;
+        text-align: center;
+        padding: 70px 20px;
+        position: relative;
+    }
+    header h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    header p {
+        font-size: 1.3em;
+        text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+    @keyframes gradientBG {
+        0%{background-position:0% 50%;}
+        50%{background-position:100% 50%;}
+        100%{background-position:0% 50%;}
+    }
+
+    nav {
+        background-color: #004d33;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        list-style: none;
+    }
+    nav ul li {margin: 0 15px;}
+    nav ul li a {
+        color: #fff;
+        padding: 15px 12px;
+        font-weight: bold;
+        display: block;
+        transition: 0.3s;
+    }
+    nav ul li a:hover {
+        background-color: #006644;
+        border-radius: 5px;
+        transform: scale(1.05);
+    }
+
+    section {padding: 60px 20px; max-width:1200px; margin:auto;}
+    section h2 {
+        text-align:center;
+        margin-bottom:40px;
+        color:#006644;
+        font-size:2.4em;
+        position:relative;
+        font-weight:700;
+    }
+    section h2::after {
+        content:'';
+        display:block;
+        width:100px;
+        height:4px;
+        background-color:#00cc66;
+        margin:10px auto 0;
+        border-radius:3px;
+    }
+    section p {max-width:900px; margin:15px auto; text-align:center; font-size:1.1em;}
+
+    .cards {
+        display:flex;
+        flex-wrap:wrap;
+        gap:25px;
+        justify-content:center;
+    }
+    .card {
+        background-color:#fff;
+        border-radius:20px;
+        box-shadow:0 12px 25px rgba(0,0,0,0.15);
+        padding:20px;
+        width:300px;
+        text-align:center;
+        transition: transform 0.4s, box-shadow 0.4s;
+    }
+    .card:hover {
+        transform: translateY(-15px) scale(1.05);
+        box-shadow:0 20px 30px rgba(0,0,0,0.25);
+    }
+    .card img {
+        width:100%;
+        border-radius:15px;
+        margin-bottom:15px;
+        transition: transform 0.4s;
+    }
+    .card img:hover {transform: scale(1.08);}
+
+    footer {
+        background-color:#004d33;
+        color:#fff;
+        text-align:center;
+        padding:25px 20px;
+        font-size:0.95em;
+    }
+
+    @media(max-width:768px){
+        nav ul {flex-direction:column; align-items:center;}
+        .cards {flex-direction:column; align-items:center;}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>مرحبا بكم في مكناس</h1>
+    <p>مدينة الإمبراطوريات والثقافة المغربية الأصيلة</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#history">تاريخ مكناس</a></li>
+        <li><a href="#tourism">الأماكن السياحية</a></li>
+        <li><a href="#food">الأكل التقليدي</a></li>
+        <li><a href="#hotels">الفنادق</a></li>
+    </ul>
+</nav>
+
+<section id="history">
+    <h2>تاريخ مكناس</h2>
+    <p>مكناس، إحدى المدن الإمبراطورية المغربية، تأسست في القرن الحادي عشر، وتشتهر بأسوارها التاريخية وقصورها العريقة التي تعكس العمارة المغربية الأصيلة.</p>
+</section>
+
+<section id="tourism">
+    <h2>الأماكن السياحية</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>باب منصور</h3>
+            <p>أحد أجمل أبواب المدينة ويشتهر بزخارفه الرائعة وفخامته المعمارية.</p>
+        </div>
+        <div class="card">
+            <h3>قصر السلطان</h3>
+            <p>قصر رائع يعكس روعة العمارة المغربية في عهد مولاي إسماعيل.</p>
+        </div>
+        <div class="card">
+            <h3>ضريح مولاي إسماعيل</h3>
+            <p>مقام السلطان الذي أسس المدينة ويعد من أهم المعالم الدينية والسياحية.</p>
+        </div>
+    </div>
+</section>
+
+<section id="food">
+    <h2>الأكل التقليدي</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>الكسكس</h3>
+            <p>الكسكس المغربي الشهير يقدم مع الخضار واللحم أو الدجاج.</p>
+        </div>
+        <div class="card">
+            <h3>الحريرة</h3>
+            <p>شوربة تقليدية مغربية غنية بالنكهات ومميزة في رمضان.</p>
+        </div>
+    </div>
+</section>
+
+<section id="hotels">
+    <h2>الفنادق</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>فندق مكناس الكبير</h3>
+            <p>إقامة فاخرة بالقرب من وسط المدينة التاريخي مع جميع الخدمات الحديثة.</p>
+        </div>
+        <div class="card">
+            <h3>رياض تقليدي</h3>
+            <p>تجربة إقامة تقليدية مغربية أصيلة في قلب المدينة.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>حقوق الطبع © 2025 </p>
+</footer>
+
+</body>
+</html>
